@@ -1,0 +1,16 @@
+#!/bin/bash
+
+# Define your secret password (hashed or plaintext for demo, use safer ways in real pr>
+PASSWORD="BRPGAVTAN(90deg)"
+
+# Ask for password
+read -sp "" input
+echo
+
+if [[ "$input" == "$PASSWORD" ]]; then
+    # Launch the hidden brave-browser binary
+    /usr/bin/PersonalB &
+else
+    echo "❌ Incorrect password. Access denied."
+    exit 1
+fi
